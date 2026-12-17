@@ -70,7 +70,3 @@ training_config:
       offset: 1
       num_steps: 5
       policy: "fixed"
-      timestep_weight:
-        gamma_decay:
-          decay_factor: 0.8
-
